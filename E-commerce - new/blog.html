@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecommerce Website</title>
+    <link
+      rel="stylesheet"
+      href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <section id="header">
+      <a href="#"><img src="img/logo.png" class="logo" /></a>
+
+      <div>
+        <ul id="navbar">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a class="active" href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a id="bag" href="cart.html"
+              ><i class="fal fa-shopping-cart cart"></i
+            ></a>
+          </li>
+          <a id="close"><i class="fas fa-times"></i></a>
+        </ul>
+      </div>
+      <div id="mobile">
+        <a href="cart.html"><i class="fal fa-shopping-cart cart"></i></a>
+        <i id="bar" class="fas fa-outdent"></i>
+      </div>
+    </section>
+
+    <section id="page-header" class="blog-header">
+      <h2>#BehindTheStyle</h2>
+      <p>Read all case studies about our products!</p>
+    </section>
+
+    <section id="blog">
+      <div class="blog-box">
+        <div class="blog-img">
+          <img src="img/blog/Blog1.jpg" alt="blog-image" />
+        </div>
+        <div class="blog-details">
+          <h4>The Power of Shopping in Style</h4>
+          <p>
+            Step into the world of elegance where fashion meets confidence.
+            Explore how the right outfit can empower your day and elevate your
+            personality. Shopping is more than buying-it's about expressing who
+            you are.
+          </p>
+        </div>
+        <h1>13/07</h1>
+      </div>
+      <div class="blog-box">
+        <div class="blog-img">
+          <img src="img/blog/Blog2.jpg" alt="blog-image" />
+        </div>
+        <div class="blog-details">
+          <h4>Perfect Your Wardrobe</h4>
+          <p>
+            A well-organized wardrobe isn't just for show-it's your style
+            toolbox. Discover tips on curating a modern, wearable, and versatile
+            clothing collection that fits every occasion.
+          </p>
+        </div>
+        <h1>30/08</h1>
+      </div>
+      <div class="blog-box">
+        <div class="blog-img">
+          <img src="img/blog/Blog3.jpg" alt="blog-image" />
+        </div>
+        <div class="blog-details">
+          <h4>Elevate With Simplicity</h4>
+          <p>
+            Clean lines, soft tones, and timeless pieces. Embrace the power of
+            minimalism in men’s fashion, and see how simple styles can make the
+            boldest statements.
+          </p>
+        </div>
+        <h1>21/09</h1>
+      </div>
+      <div class="blog-box">
+        <div class="blog-img">
+          <img src="img/blog/Blog4.jpg" alt="blog-image" />
+        </div>
+        <div class="blog-details">
+          <h4>Matching Elegance</h4>
+          <p>
+            Fashion looks better when shared. Take a look at stylish couples who
+            coordinate effortlessly and turn heads together. Get inspired for
+            your next date look or joint fashion shoot!
+          </p>
+        </div>
+        <h1>22/10</h1>
+      </div>
+    </section>
+
+    <section id="pagination" class="section-p1">
+      <a href="#">1</a>
+      <a href="#">2</a>
+      <a href="#"><i class="fal fa-long-arrow-alt-right"></i></a>
+    </section>
+
+    <section id="newsletter" class="section-p1 section-m1">
+      <div class="newstext">
+        <h3>Sing Up For Newsletter</h3>
+        <p>
+          Get E-mail updates about our latest shop and
+          <span>special offers.</span>
+        </p>
+      </div>
+      <div class="form">
+        <input type="email" id="emailInput" placeholder="Your email address" />
+        <button type="submit" class="normal" onclick="onSubmit()">
+          Sign Up
+        </button>
+      </div>
+    </section>
+
+    <footer class="section-p1">
+      <div class="col">
+        <img class="logo" src="img/logo.png" />
+        <h4>Contect</h4>
+        <p><strong>Address: </strong>D-123 Maruti sector-20, Gandhinagar</p>
+        <p><strong>Phone: </strong>+91 567 2222 365 / (+91) 01 2345 6789</p>
+        <p><strong>Time: </strong>10:00AM to 6:00PM, Mon - Sat</p>
+        <div class="follow">
+          <h4>Follow Us</h4>
+          <div class="icon">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <h4>About</h4>
+        <a href="about.html">About us</a>
+        <a href="#">Delivery Information</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms and conditions</a>
+        <a href="contact.html">Contact us</a>
+      </div>
+
+      <div class="col">
+        <h4>My Account</h4>
+        <a href="#">Sing In</a>
+        <a href="cart.html">View Cart</a>
+        <a href="#">My Wishlist</a>
+        <a href="#">Track My Order</a>
+        <a href="contact.html">Help</a>
+      </div>
+
+      <div class="col install">
+        <h4>Install App</h4>
+        <p>From App Store and Google Play</p>
+        <div class="row">
+          <img src="img/pay/app.jpg" alt="App Store image" />
+          <img src="img/pay/play.jpg" alt="Google Play image" />
+        </div>
+        <p>Secured Payment Gateway</p>
+        <img src="img/pay/pay.png" alt="Payment Gateway image" />
+      </div>
+      <div class="copyright">
+        <p>@ 2024, Ajay Panchal - Ecommerce Web</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
